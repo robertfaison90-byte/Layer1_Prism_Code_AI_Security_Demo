@@ -1,0 +1,23 @@
+name: PROTHEUS Community CI
+on:
+  push:
+    paths:
+      - 'protheus-community/**'
+      - '.github/workflows/protheus-ci.yml'
+  pull_request:
+    paths:
+      - 'protheus-community/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node protheus-community/test.cjs
