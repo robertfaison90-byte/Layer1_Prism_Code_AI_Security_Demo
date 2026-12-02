@@ -1,0 +1,3 @@
+# PROTHEUS AI v0.2.0 — artifact integrity preview
+
+Python 3, standard library only. From this directory run `python artifact_verify.py synthetic.bin` to compute a SHA-256 fingerprint, or `python artifact_verify.py synthetic.bin --expected TRUSTED_DIGEST` to compare against a trusted 64-character hexadecimal digest. Exit codes: 0 match or fingerprint success, 1 mismatch, 2 input or file error. Run `python -m unittest test_artifact_verify` for tests. Never obtain the expected digest solely from an untrusted artifact supplier. A match does not establish safety, provenance or authenticity; this utility does not deserialize models or enforce integrity at load time. No proprietary code or trained models included.
