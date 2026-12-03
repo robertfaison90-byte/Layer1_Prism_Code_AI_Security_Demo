@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 name = "protheus-ai"
 version = "0.3.0"
 description = "Local SHA-256 artifact integrity verification"
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 license = "MIT"
 license-files = ["LICENSE"]
 [project.scripts]
