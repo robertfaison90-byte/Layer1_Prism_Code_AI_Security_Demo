@@ -1,4 +1,4 @@
-# PROTHEUS AI — Community Edition v0.3.0
+# PROTHEUS AI — Community Edition v0.3.1
 
 MIT-licensed local SHA-256 artifact integrity utility and separate synthetic browser simulator. Python 3.11+ required; CI targets Python 3.11–3.14 and Node 22. Previous local validation used Python 3.13.5 and Node 22.16.0.
 
