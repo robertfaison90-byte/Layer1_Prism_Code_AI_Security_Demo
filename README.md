@@ -66,7 +66,7 @@ MIT; see `LICENSE`. Contributions welcome via issues and reviewed pull requests.
 
 The [community edition](protheus-community/README.md) contains a separate SHA-256 artifact integrity utility and deterministic educational browser simulator. Unlike PRISM Code Tags, a digest comparison alone does not authenticate a signer. Neither the simulator nor the digest utility establishes model safety.
 
-From a fresh checkout, with Python 3.9+ and Node.js installed:
+From a fresh checkout, with Python 3.11+ and Node.js 22 installed:
 
 ```bash
 cd protheus-community
