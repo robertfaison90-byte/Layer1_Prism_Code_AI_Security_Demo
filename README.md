@@ -60,4 +60,20 @@ v0.1: local signing and verification, tests, MIT license. v0.2 proposal: integra
 
 ## License and community
 
-MIT; see `LICENSE`. Contributions welcome via issues and reviewed pull requests. This repository contains only the public first-layer Python package. The private PRISM Guard prototype, research source records, model artifacts and customer information are not part of this release. See `CONTRIBUTING.md`, `SECURITY.md` and `docs/RELEASE_PROCESS.md`.
+MIT; see `LICENSE`. Contributions welcome via issues and reviewed pull requests. This repository contains the public first-layer Python package and the separate PROTHEUS Community Edition. The private PRISM Guard prototype, research source records, model artifacts and customer information are not part of this release. See `CONTRIBUTING.md`, `SECURITY.md` and `docs/RELEASE_PROCESS.md`.
+
+## PROTHEUS AI Community Edition v0.3.0
+
+The [community edition](protheus-community/README.md) contains a separate SHA-256 artifact integrity utility and deterministic educational browser simulator. Unlike PRISM Code Tags, a digest comparison alone does not authenticate a signer. Neither the simulator nor the digest utility establishes model safety.
+
+From a fresh checkout, with Python 3.9+ and Node.js installed:
+
+```bash
+cd protheus-community
+python -m pip install .
+python -m unittest discover -s tests -v
+python -m unittest test_artifact_verify -v
+node test.cjs
+```
+
+Open `protheus-community/index.html` from the repository root in a browser. See [Issue #3](https://github.com/robertfaison90-byte/Layer1_Prism_Code_AI_Security_Demo/issues/3) for developer feedback. Browser compatibility and remote CI status require independent verification.
