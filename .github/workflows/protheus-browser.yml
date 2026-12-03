@@ -1,0 +1,36 @@
+name: PROTHEUS Browser Validation
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'protheus-community/**'
+      - '.github/workflows/protheus-browser.yml'
+  pull_request:
+    paths:
+      - 'protheus-community/**'
+      - '.github/workflows/protheus-browser.yml'
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit]
+    defaults:
+      run:
+        working-directory: protheus-community
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false @playwright/test@1.56.1
+      - run: npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Run browser acceptance tests
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/protheus-http.log 2>&1 &
+          trap 'kill $!' EXIT
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/index.html >/dev/null && break; sleep 1; done
+          npx playwright test browser.spec.cjs --browser=${{ matrix.browser }} --workers=1
