@@ -1,6 +1,6 @@
 # PRISM Code Tags
 
-**The first open-source layer of PRISM EVO.** A small Python library and command-line tool that attaches an Ed25519-signed provenance tag to **any model file** and verifies its SHA-256 digest before an engineer loads or distributes the file. Owned by Robert James Faison. MIT licensed. Research release v0.1.0.
+**The first open-source layer of PRISM EVO.** A small Python library and command-line tool that attaches an Ed25519-signed provenance tag to **any model file** and verifies its SHA-256 digest before an engineer loads or distributes the file. Maintained by PROTHEUS AI Research. MIT licensed. Research release v0.1.0.
 
 **Release:** [PRISM Code Tags v0.1.0](https://github.com/robertfaison90-byte/Layer1_Prism_Code_AI_Security_Demo/releases/tag/PRISM_EVO_LEVEL1) (published tag: `PRISM_EVO_LEVEL1`). [Read the release notes](docs/RELEASE_NOTES_v0.1.0.md). Engineers can [share integration feedback](https://github.com/robertfaison90-byte/Layer1_Prism_Code_AI_Security_Demo/issues/2).
 
@@ -60,7 +60,7 @@ v0.1: local signing and verification, tests, MIT license. v0.2 proposal: integra
 
 ## License and community
 
-MIT; see `LICENSE`. Contributions welcome via issues and reviewed pull requests. This repository contains the public first-layer Python package and the separate PROTHEUS Community Edition. The private PRISM Guard prototype, research source records, model artifacts and customer information are not part of this release. See `CONTRIBUTING.md`, `SECURITY.md` and `docs/RELEASE_PROCESS.md`.
+MIT; see `LICENSE`. Project contact: Protheus_AI_Research@Proton.me. Contributions welcome via issues and reviewed pull requests. This repository contains the public first-layer Python package and the separate PROTHEUS Community Edition. The private PRISM Guard prototype, research source records, model artifacts and customer information are not part of this release. See `CONTRIBUTING.md`, `SECURITY.md` and `docs/RELEASE_PROCESS.md`.
 
 ## PROTHEUS AI Community Edition v0.3.1 (unreleased)
 
