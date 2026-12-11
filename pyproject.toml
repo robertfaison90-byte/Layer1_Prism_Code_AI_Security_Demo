@@ -9,7 +9,7 @@ description = "Offline cryptographic tags for model artifacts with explicit trus
 readme = "README.md"
 requires-python = ">=3.10"
 license = {file = "LICENSE"}
-authors = [{name = "Robert James Faison"}]
+authors = [{name = "PROTHEUS AI Research", email = "Protheus_AI_Research@Proton.me"}]
 dependencies = ["cryptography>=42,<51"]
 classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Topic :: Security :: Cryptography"]
 
